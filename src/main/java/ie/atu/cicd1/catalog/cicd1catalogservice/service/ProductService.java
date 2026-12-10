@@ -32,7 +32,8 @@ public class ProductService {
     Category category = categoryRepository
             .findById(request.categoryId())
             .orElseThrow(() -> new ResponseStatusException(
-                    HttpStatus.BAD_REQUEST, "Category does not exist"));
+                    HttpStatus.BAD_REQUEST,
+                    "Category with id " + request.categoryId() + " does not exist"));
 
     Product product = new Product();
     product.setName(request.name());
