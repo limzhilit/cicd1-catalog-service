@@ -1,6 +1,9 @@
 Service: Catalog  
 Port: 8081  
 Endpoints:
+- /categories
+    - GET: Get all categories
+    - POST: Add one category (JSON body: `{"name":"Laptop"}`)
 - /products
     - GET: Get all product in catalog
     - POST: Add one product to catalog
